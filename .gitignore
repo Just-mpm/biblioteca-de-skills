@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+show_it_once_output/
+dist/
