@@ -3,10 +3,10 @@
 ## Fumaça (antes de qualquer vídeo)
 
 ```bash
-node build/build.js montagem/exemplo.js        # [kit-video] … · 32.00s · 7 composições
-node build/hf.js check                         # 0 error(s), 1 warning(s) → film_silent
-node build/build.js montagem/exemplo-short.js  # [kit-video] … 9:16 … · 30.50s · 5 composições
-node build/hf.js check                         # 0 error(s), 1 warning(s) → film_silent
+node motor/build.js montagem/exemplo.js        # [kit-video] … · 32.00s · 7 composições
+node motor/hf.js check                         # 0 error(s), 1 warning(s) → film_silent
+node motor/build.js montagem/exemplo-short.js  # [kit-video] … 9:16 … · 30.50s · 5 composições
+node motor/hf.js check                         # 0 error(s), 1 warning(s) → film_silent
 ```
 
 O aviso `film_silent` é esperado: os exemplos não têm áudio. Em qualquer outro lugar, é falta de trilha. Short com aviso de `outside_safe_zone` ou `line_unread` é bloqueio de qualidade: reescreva a cena.
@@ -36,11 +36,11 @@ Se o build falhar aqui, o problema é ambiente — não a sua montagem.
 
 ## Antes de fechar
 
-- [ ] `node build/build.js montagem/<slug>.js` sem erro.
-- [ ] `node build/hf.js check` com **0 erros**.
-- [ ] `node build/hf.js snapshot --at <momentos de virada> --no-end --keep` e as imagens abertas.
+- [ ] `node motor/build.js montagem/<slug>.js` sem erro.
+- [ ] `node motor/hf.js check` com **0 erros**.
+- [ ] `node motor/hf.js snapshot --at <momentos de virada> --no-end --keep` e as imagens abertas.
 - [ ] Primeiro frame sem estado final; meio dos movimentos sem congelamento; último frame sem texto cortado.
-- [ ] `mkdir -p entregas/<slug>` e `node build/hf.js render --quality delivery -o entregas/<slug>/<slug>.mp4`.
+- [ ] `mkdir -p entregas/<slug>` e `node motor/hf.js render --quality delivery -o entregas/<slug>/<slug>.mp4`.
 - [ ] `entregas/<slug>/` com MP4, capa e `youtube.md` com caminhos reais.
 - [ ] Peça nova (se houve) registrada em `index.js` e `CATALOGO.md` regenerado pelo build.
 - [ ] Artefatos limpos: `index.html`, `compositions/`, `assets/lib/kit-motor.js` e `.hyperframes/` não vão na entrega.

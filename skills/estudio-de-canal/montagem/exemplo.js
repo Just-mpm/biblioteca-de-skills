@@ -136,7 +136,7 @@ export default {
           {
             tipo: "texto",
             tom: "mono",
-            texto: "node build/build.js montagem/SEU-VIDEO.js",
+            texto: "node motor/build.js montagem/SEU-VIDEO.js",
             tamanho: 28,
             cor: "var(--cyan)",
             x: 140,

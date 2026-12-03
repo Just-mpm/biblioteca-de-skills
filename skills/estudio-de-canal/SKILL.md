@@ -97,11 +97,11 @@ Regras que evitam retrabalho:
 ## 5. Build, conferência, render
 
 ```bash
-node build/build.js montagem/<slug>.js
-node build/hf.js check                       # no vertical injeta --safe-zone shorts + --caption-zone
-node build/hf.js snapshot --at 5.5,19 --no-end --keep
+node motor/build.js montagem/<slug>.js
+node motor/hf.js check                       # no vertical injeta --safe-zone shorts + --caption-zone
+node motor/hf.js snapshot --at 5.5,19 --no-end --keep
 mkdir -p entregas/<slug>
-node build/hf.js render --quality delivery -o entregas/<slug>/<slug>.mp4
+node motor/hf.js render --quality delivery -o entregas/<slug>/<slug>.mp4
 ```
 
 - `build` gera `index.html`, `compositions/` e `assets/lib/kit-motor.js` — **artefatos**, nunca vão na entrega. Sempre builde antes do `check`: ele valida o `index.html` da raiz, e o pacote não vem buildado.

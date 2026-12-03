@@ -12,7 +12,7 @@
 import { envolver } from "./base.js";
 import { prosa } from "../prosa.js";
 
-/* Piso de tempo de tela do cartão. O build (build/compilar.js) usa este número
+/* Piso de tempo de tela do cartão. O build (motor/compilar.js) usa este número
    para esticar a última cena quando a narração termina colada no corte — sem
    isso o cartão herdava só a cauda do áudio (~1,6 s). */
 export const MIN_JANELA = 10;

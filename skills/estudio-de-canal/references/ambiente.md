@@ -33,7 +33,7 @@ npx --yes hyperframes@0.9.104 --version     # baixa e fixa o CLI
 pip install --quiet pillow                  # só se for tratar imagem
 ```
 
-- `build/hf.js` resolve o binário sozinho: usa o HyperFrames do workspace quando existe e cai para `npx --yes hyperframes@0.9.104` fora dele.
+- `motor/hf.js` resolve o binário sozinho: usa o HyperFrames do workspace quando existe e cai para `npx --yes hyperframes@0.9.104` fora dele.
 - **A versão é fixa de propósito.** Não atualize para 0.10.x sem refazer um build de exemplo e um `check`.
 - GSAP já vem em `assets/lib/gsap.min.js`. Não instale.
 - Em tempo de execução o pacote **não** depende de rede: instalação é passo seu, antes de montar.
@@ -43,10 +43,10 @@ pip install --quiet pillow                  # só se for tratar imagem
 Antes de qualquer vídeo, na raiz do pacote:
 
 ```bash
-node build/build.js montagem/exemplo.js
-node build/hf.js check
-node build/build.js montagem/exemplo-short.js
-node build/hf.js check
+node motor/build.js montagem/exemplo.js
+node motor/hf.js check
+node motor/build.js montagem/exemplo-short.js
+node motor/hf.js check
 ```
 
 Espere, no 16:9, `[kit-video] … · 16:9 (1920×1080) · 32.00s · 7 composições` e `✓ Build concluído`; no 9:16, `· 30.50s · 5 composições`. Nos dois, `check` com `0 error(s)` e o aviso `film_silent` — o exemplo não tem áudio, é esperado.

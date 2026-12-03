@@ -4,9 +4,9 @@
   "type": "module",
   "description": "Estúdio-guia de canal: manual, arte de referência e motor de montagem em HyperFrames",
   "scripts": {
-    "build": "node build/build.js",
-    "check": "node build/hf.js check",
-    "preview": "node build/hf.js preview",
-    "snapshot": "node build/hf.js snapshot --at 5.5,19 --no-end --keep"
+    "build": "node motor/build.js",
+    "check": "node motor/hf.js check",
+    "preview": "node motor/hf.js preview",
+    "snapshot": "node motor/hf.js snapshot --at 5.5,19 --no-end --keep"
   }
 }

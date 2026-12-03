@@ -34,6 +34,7 @@ import * as passos from "./passos.js";
 import * as checklist from "./checklist.js";
 import * as fim from "./fim.js";
 import { caixaDeProsa } from "../prosa.js";
+import { posicionada } from "./base.js";
 
 export const PECAS = {
   figura: figura,
@@ -97,6 +98,19 @@ export function montarPeca(tipo, props = {}) {
     throw new Error(`peça "${tipo}" não devolveu html`);
   }
   if (saida.css) cssPendente.set(tipo, saida.css);
+
+  const zVal = Number(props.z);
+  if (Number.isFinite(zVal) && zVal !== 0) {
+    const pos = posicionada(props);
+    const idAttr = props.id != null && String(props.id).trim()
+      ? ` data-camada-id="${String(props.id).trim().replace(/"/g, "&quot;")}"`
+      : "";
+    const htmlComZ = pos
+      ? `<div class="cv-camada-z" data-camada-z="${zVal}"${idAttr} style="position:absolute;inset:0;transform:translateZ(${zVal}px);transform-style:preserve-3d;pointer-events:none"><div style="pointer-events:auto">${saida.html}</div></div>`
+      : `<div class="cv-camada-z" data-camada-z="${zVal}"${idAttr} style="transform:translateZ(${zVal}px);transform-style:preserve-3d">${saida.html}</div>`;
+    return { ...saida, html: htmlComZ };
+  }
+
   return saida;
 }
 

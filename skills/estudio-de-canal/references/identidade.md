@@ -91,7 +91,7 @@ Enquanto o PNG não existir, a peça `figura` desenha um quadro tracejado no lug
 
 Abra o projeto na sua ferramenta de IA e cole:
 
-> Leia `references/identidade.md` e me faça as perguntas dos sete blocos, uma de cada vez. Com as respostas, atualize `assets/film.css` (paleta), `references/editorial.md` (público, pilares e tom) e `references/visual.md` (traço). Depois, no personagem: gere a folha de referência, gere as seis poses com fundo transparente, salve em `assets/personagem/`, rode `py -3 ferramentas/normalizar-poses.py` e registre as fichas em `biblioteca/personagem.js`; troque também `assets/logomarca.png`. Ao terminar, rode `node build/build.js montagem/exemplo.js` e me mostre o snapshot — se aparecer caixa tracejada no lugar do personagem, é pose faltando.
+> Leia `references/identidade.md` e me faça as perguntas dos sete blocos, uma de cada vez. Com as respostas, atualize `assets/film.css` (paleta), `references/editorial.md` (público, pilares e tom) e `references/visual.md` (traço). Depois, no personagem: gere a folha de referência, gere as seis poses com fundo transparente, salve em `assets/personagem/`, rode `py -3 ferramentas/normalizar-poses.py` e registre as fichas em `biblioteca/personagem.js`; troque também `assets/logomarca.png`. Ao terminar, rode `node motor/build.js montagem/exemplo.js` e me mostre o snapshot — se aparecer caixa tracejada no lugar do personagem, é pose faltando.
 
 ## Pronto quando
 
@@ -100,4 +100,4 @@ Abra o projeto na sua ferramenta de IA e cole:
 - [ ] paleta trocada e conferida no snapshot;
 - [ ] logomarca substituída;
 - [ ] personagem definido, seis poses geradas e fichadas;
-- [ ] `node build/build.js montagem/exemplo.js` passa sem erro.
+- [ ] `node motor/build.js montagem/exemplo.js` passa sem erro.

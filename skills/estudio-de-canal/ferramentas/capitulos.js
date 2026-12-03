@@ -12,7 +12,7 @@ const CHAPTERS = [
 
 if (!fs.existsSync("index.html")) {
   console.error(
-    "index.html não existe: rode `node build/build.js montagem/<slug>.js` antes de gerar os capítulos.",
+    "index.html não existe: rode `node motor/build.js montagem/<slug>.js` antes de gerar os capítulos.",
   );
   process.exit(1);
 }
@@ -31,7 +31,7 @@ const hhmmss = (t) => {
 };
 
 if (!cenas.size) {
-  console.error("index.html não tem cenas compiladas: rode `node build/build.js montagem/<slug>.js` antes.");
+  console.error("index.html não tem cenas compiladas: rode `node motor/build.js montagem/<slug>.js` antes.");
   process.exit(1);
 }
 

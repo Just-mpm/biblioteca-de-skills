@@ -92,8 +92,8 @@ Anote a fração do centro do aro (`0.502, 0.432`) e o raio (`0.379`) no coment�
 Um `check` limpo não diz que a arte está certa. Builde e olhe:
 
 ```bash
-node build/build.js montagem/<slug>.js
-node build/hf.js snapshot --at 2,8 --no-end --keep
+node motor/build.js montagem/<slug>.js
+node motor/hf.js snapshot --at 2,8 --no-end --keep
 ```
 
 Abra o PNG do snapshot. Os defeitos que aparecem na hora:

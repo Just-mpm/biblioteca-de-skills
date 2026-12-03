@@ -1,5 +1,5 @@
 /* Estúdio-guia — fonte embarcada: JetBrains Mono
-   Subset de código (ASCII + acentos + pontuação técnica). Carregado por build/*.js antes do film.css.
+   Subset de código (ASCII + acentos + pontuação técnica). Carregado por motor/*.js antes do film.css.
    Um arquivo por família, com subset: o upload no Gemini limita a soma do texto do pacote. */
 @font-face {
   font-family: "JetBrains Mono";

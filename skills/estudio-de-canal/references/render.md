@@ -3,11 +3,11 @@
 ## 1. A ordem que não se pula
 
 ```bash
-node build/build.js montagem/<slug>.js                 # 1. dados → HTML
-node build/hf.js check                                 # 2. conferência no navegador
-node build/hf.js snapshot --at 5.5,19 --no-end --keep  # 3. olho humano
+node motor/build.js montagem/<slug>.js                 # 1. dados → HTML
+node motor/hf.js check                                 # 2. conferência no navegador
+node motor/hf.js snapshot --at 5.5,19 --no-end --keep  # 3. olho humano
 mkdir -p entregas/<slug>
-node build/hf.js render --quality delivery -o entregas/<slug>/<slug>.mp4
+node motor/hf.js render --quality delivery -o entregas/<slug>/<slug>.mp4
 ```
 
 **Sempre builde antes do `check`.** O `check` valida o `index.html` que estiver na raiz — e a raiz do pacote **não vem buildada de propósito**. Se o build falhou e você for direto para o `check`, ele reprova (ou aprova) um arquivo que não é o seu vídeo.
@@ -17,7 +17,7 @@ O `build` gera `index.html`, `compositions/` e `assets/lib/kit-motor.js`. São *
 ## 2. Build
 
 ```bash
-node build/build.js montagem/<slug>.js
+node motor/build.js montagem/<slug>.js
 ```
 
 Saída esperada (exemplo, sem áudio):
@@ -64,7 +64,7 @@ Avisos que **não** bloqueiam:
 ## 3. Check
 
 ```bash
-node build/hf.js check
+node motor/hf.js check
 ```
 
 Roda o linter do HyperFrames contra o `index.html`. Interpretação:
@@ -84,7 +84,7 @@ Em filme **9:16** o wrapper injeta `--safe-zone shorts` e `--caption-zone` sozin
 ## 4. Snapshot — o teste que o linter não faz
 
 ```bash
-node build/hf.js snapshot --at 2,5.5,19 --no-end --keep
+node motor/hf.js snapshot --at 2,5.5,19 --no-end --keep
 ```
 
 As imagens caem em `.hyperframes/artifacts/snapshots/<id>/`. Abra e procure, em cada uma:
@@ -100,7 +100,7 @@ Um `check` limpo com a cena errada continua sendo a cena errada.
 
 ```bash
 mkdir -p entregas/<slug>
-node build/hf.js render --quality delivery -o entregas/<slug>/<slug>.mp4
+node motor/hf.js render --quality delivery -o entregas/<slug>/<slug>.mp4
 ```
 
 - `--quality delivery` é o padrão de entrega; `draft` serve para olhar rápido.

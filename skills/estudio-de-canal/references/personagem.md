@@ -88,5 +88,5 @@ Uma pose por vídeo de 4–6 min costuma bastar. Trocar de pose no meio da fala 
 - [ ] folha de referência em `assets/personagem/folha-de-personagem.png`;
 - [ ] seis poses (ou as suas) em PNG com fundo transparente e margem recortada;
 - [ ] fichas registradas com `ve` conferido no arquivo;
-- [ ] `node build/build.js montagem/exemplo.js` sem aviso de pose ausente;
+- [ ] `node motor/build.js montagem/exemplo.js` sem aviso de pose ausente;
 - [ ] snapshot com o personagem na altura certa em 16:9 e 9:16.

@@ -28,7 +28,7 @@ Se uma seção não se aplica, escreva "não se aplica" e diga por quê. Não in
 
 Capítulos nunca são escritos à mão. O processo:
 
-1. Faça o build (`node build/build.js montagem/<slug>.js`) — ele gera o `index.html` compilado.
+1. Faça o build (`node motor/build.js montagem/<slug>.js`) — ele gera o `index.html` compilado.
 2. Edite a lista `CHAPTERS` em `ferramentas/capitulos.js`: cada item é `["id-da-cena", "título do capítulo"]`, e o `id` tem que existir no build (`s01`, `s05`...). Deixe a lista vazia para o script **listar as cenas do seu build** — ele mostra `m:ss id (duração)`.
 3. Rode `node ferramentas/capitulos.js`. Ele imprime `m:ss Título` por capítulo, avisa se algum intervalo tem menos de 10 s ou está fora de ordem, e mostra a duração total.
 4. Cole a saída na seção de capítulos e registre que veio do build.

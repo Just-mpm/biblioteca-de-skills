@@ -1,5 +1,5 @@
 /* Estúdio-guia — fonte embarcada: Montserrat
-   Subset latin e tipografia (cobre o português e os símbolos do kit). Carregado por build/*.js antes do film.css.
+   Subset latin e tipografia (cobre o português e os símbolos do kit). Carregado por motor/*.js antes do film.css.
    Um arquivo por família, com subset: o upload no Gemini limita a soma do texto do pacote. */
 @font-face {
   font-family: "Montserrat";
